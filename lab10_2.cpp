@@ -1,7 +1,18 @@
 #include<iostream>
 using namespace std;
 
-//Write the function printO() here
+void printO(int row, int col){
+	if(row <= 0 || col < 0){
+		cout << "Invalid input";
+	}else{
+		for(int ir = 0; ir < row; ir++){
+			for(int ic = 0; ic < col; ic++){
+				cout << "O";
+			}
+			cout << "\n";
+		}
+	}
+}
 
 int main(){
 	
